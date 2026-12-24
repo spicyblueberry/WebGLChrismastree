@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.tmp/
+.edge-profile/
+.edge-cdp*/
+.edge-shot/
+.build.out
+.build.err
+.vite/
+*.log
+.edge-verify/
+.edge-gesture/
+.edge-demo/
+.demo/
+
+# 截图只保留 README 用到的预览图
+shots/*
+!shots/intro.png
